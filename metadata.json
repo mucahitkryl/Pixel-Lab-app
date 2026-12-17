@@ -1,0 +1,6 @@
+{
+  "name": "Piksel Lab",
+  "description": "Gonzalez & Woods ve Introduction to Digital Image Processing kaynaklarına dayalı, etkileşimli dijital görüntü işleme dersleri, canlı parametreli görüntü işleme laboratuvarı, Python/OpenCV örnekleri ve piksel matrisi simülatörü.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

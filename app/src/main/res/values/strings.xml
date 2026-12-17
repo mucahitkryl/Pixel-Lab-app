@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Piksel Lab</string>
+    <string name="nav_curriculum">Dersler</string>
+    <string name="nav_lab">Laboratuvar</string>
+    <string name="nav_matrix">Matris</string>
+    <string name="nav_quiz">Sınav</string>
+    <string name="curriculum_subtitle">Gonzalez &amp; Woods · Intro to DIP</string>
+    <string name="curriculum_progress_title">Müfredat İlerlemesi</string>
+    <string name="lab_pick_photo">Galeriden Seç</string>
+    <string name="lab_view_split">Bölünmüş</string>
+    <string name="lab_view_side_by_side">Yan Yana</string>
+    <string name="lab_view_result">Sonuç</string>
+    <string name="lab_show_python">Python / OpenCV Kodu</string>
+    <string name="action_copy_code">Kodu Kopyala</string>
+    <string name="action_copied">Panoya kopyalandı</string>
+    <string name="action_try_in_lab">Laboratuvarda Canlı Uygula</string>
+    <string name="action_mark_complete">Bölümü Tamamlandı İşaretle</string>
+    <string name="action_completed">Tamamlandı</string>
+    <string name="action_back">Geri</string>
+    <string name="action_reset">Sıfırla</string>
+    <string name="cd_original_image">Orijinal görüntü</string>
+    <string name="cd_processed_image">İşlenmiş görüntü</string>
+    <string name="cd_split_handle">Karşılaştırma sürgüsü</string>
+</resources>
